@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Melati Oktaviani | Teknik Komputer &amp; Jaringan</title>
-<meta name="description" content="CV Melati Oktaviani, Teknik Komputer dan Jaringan (TKJ).">
+<title>Tasya Maulida | Teknik Komputer &amp; Jaringan</title>
+<meta name="description" content="CV Tasya Maulida, Teknik Komputer dan Jaringan (TKJ).">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500;1,9..144,700&family=Outfit:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
   :root{
@@ -13,7 +13,7 @@
     --panel2:#124a3a;
     --garis:rgba(232,200,114,.2);
     --emas:#e8c872;
-    --melati:#f7f5ee;
+    --sasa:#f7f5ee;
     --redup:#9fbdb1;
     --hijau:#4dff9a;
     --ambar:#ffb547;
@@ -23,7 +23,7 @@
   }
   *{margin:0;padding:0;box-sizing:border-box}
   html{scroll-behavior:smooth}
-  body{font-family:var(--isi);background:var(--bg);color:var(--melati);line-height:1.7;overflow-x:hidden;
+  body{font-family:var(--isi);background:var(--bg);color:var(--sasa);line-height:1.7;overflow-x:hidden;
     background-image:radial-gradient(circle at 50% 0%,#0c3b2e 0%,var(--bg) 60%)}
   a{color:inherit}
   :focus-visible{outline:3px solid var(--emas);outline-offset:3px}
@@ -69,12 +69,12 @@
   .btn.isi:hover{background:var(--melati);border-color:var(--melati);box-shadow:0 10px 26px rgba(232,200,114,.3)}
   .btn:active{transform:scale(.96)}
 
-  /* foto dalam bunga melati */
+  /* foto dalam bunga sasa */
   .bunga-bungkus{display:grid;place-items:center}
   .bunga{position:relative;width:min(88vw,400px);aspect-ratio:1;animation:putar 60s linear infinite}
   @keyframes putar{to{transform:rotate(360deg)}}
   .kelopak{position:absolute;left:28%;top:17%;width:44%;height:66%;border-radius:50% 50% 50% 50%/62% 62% 38% 38%;
-    background:radial-gradient(circle at 50% 30%,#fff,var(--melati) 55%,#dfe6d9);
+    background:radial-gradient(circle at 50% 30%,#fff,var(--sasa) 55%,#dfe6d9);
     transform:rotate(calc(var(--n)*72deg)) translateY(-33%);
     box-shadow:0 10px 26px rgba(0,0,0,.28),inset 0 0 0 1px rgba(232,200,114,.45);
     animation:napas 5s ease-in-out infinite;animation-delay:calc(var(--n)*-.8s)}
@@ -293,7 +293,7 @@
           <p>Saat ada gangguan, saya teliti menelusuri masalahnya langkah demi langkah, lalu mencatat topologi dan konfigurasi supaya mudah dirawat. Saya senang mempelajari teknologi jaringan baru.</p>
         </div>
         <dl class="status">
-          <div><dt>nama</dt><dd>Melati Oktaviani</dd></div>
+          <div><dt>nama</dt><dd>Tasya Maulida</dd></div>
           <div><dt>jurusan</dt><dd>Teknik Komputer &amp; Jaringan</dd></div>
           <div><dt>fokus</dt><dd>Jaringan &amp; server</dd></div>
           <div><dt>status</dt><dd style="color:var(--hijau)">● Online</dd></div>
@@ -448,14 +448,14 @@
   </section>
 </main>
 
-<footer>©️ 2026 Melati Oktaviani</footer>
+<footer>©️ 2026 Tasya Maulida/footer>
 
 <script>
   const kurang = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   /* nama mekar huruf demi huruf */
   (function(){
-    const baris = document.querySelectorAll('#nama .baris'), kata = ['Melati', 'Oktaviani'];
+    const baris = document.querySelectorAll('#nama .baris'), kata = ['Tasya', 'Maulida'];
     let n = 0;
     kata.forEach((k, bi) => [...k].forEach(ch => {
       const s = document.createElement('span'); s.className = 'huruf'; s.style.setProperty('--i', n++); s.textContent = ch; baris[bi].appendChild(s);
