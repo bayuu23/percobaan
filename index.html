@@ -13,7 +13,7 @@
     --panel2:#124a3a;
     --garis:rgba(232,200,114,.2);
     --emas:#e8c872;
-    --sasa:#f7f5ee;
+    --melati:#f7f5ee;
     --redup:#9fbdb1;
     --hijau:#4dff9a;
     --ambar:#ffb547;
@@ -23,7 +23,7 @@
   }
   *{margin:0;padding:0;box-sizing:border-box}
   html{scroll-behavior:smooth}
-  body{font-family:var(--isi);background:var(--bg);color:var(--sasa);line-height:1.7;overflow-x:hidden;
+  body{font-family:var(--isi);background:var(--bg);color:var(--melati);line-height:1.7;overflow-x:hidden;
     background-image:radial-gradient(circle at 50% 0%,#0c3b2e 0%,var(--bg) 60%)}
   a{color:inherit}
   :focus-visible{outline:3px solid var(--emas);outline-offset:3px}
@@ -69,12 +69,12 @@
   .btn.isi:hover{background:var(--melati);border-color:var(--melati);box-shadow:0 10px 26px rgba(232,200,114,.3)}
   .btn:active{transform:scale(.96)}
 
-  /* foto dalam bunga sasa */
+  /* foto dalam bunga melati */
   .bunga-bungkus{display:grid;place-items:center}
   .bunga{position:relative;width:min(88vw,400px);aspect-ratio:1;animation:putar 60s linear infinite}
   @keyframes putar{to{transform:rotate(360deg)}}
   .kelopak{position:absolute;left:28%;top:17%;width:44%;height:66%;border-radius:50% 50% 50% 50%/62% 62% 38% 38%;
-    background:radial-gradient(circle at 50% 30%,#fff,var(--sasa) 55%,#dfe6d9);
+    background:radial-gradient(circle at 50% 30%,#fff,var(--melati) 55%,#dfe6d9);
     transform:rotate(calc(var(--n)*72deg)) translateY(-33%);
     box-shadow:0 10px 26px rgba(0,0,0,.28),inset 0 0 0 1px rgba(232,200,114,.45);
     animation:napas 5s ease-in-out infinite;animation-delay:calc(var(--n)*-.8s)}
